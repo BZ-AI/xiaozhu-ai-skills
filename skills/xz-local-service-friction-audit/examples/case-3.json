@@ -1,0 +1,20 @@
+{
+  "records": [
+    {
+      "id": "A",
+      "authorized": true,
+      "anonymized": true,
+      "stage": "entry",
+      "category": "access",
+      "count": 2
+    },
+    {
+      "id": "A",
+      "authorized": true,
+      "anonymized": true,
+      "stage": "entry",
+      "category": "access",
+      "count": 3
+    }
+  ]
+}

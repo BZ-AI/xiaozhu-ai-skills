@@ -1,0 +1,12 @@
+{
+  "paths": [
+    "in/a.md"
+  ],
+  "authorized": [
+    "in/a.md"
+  ],
+  "rules": {
+    ".md": "notes"
+  },
+  "occupied": []
+}

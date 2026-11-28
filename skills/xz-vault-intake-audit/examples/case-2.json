@@ -1,0 +1,13 @@
+{
+  "paths": [
+    "in/A.md",
+    "in2/a.md"
+  ],
+  "authorized": [
+    "in/A.md",
+    "in2/a.md"
+  ],
+  "rules": {
+    ".md": "notes"
+  }
+}

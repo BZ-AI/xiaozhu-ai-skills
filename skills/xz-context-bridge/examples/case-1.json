@@ -1,0 +1,21 @@
+{
+  "allowed_sources": [
+    "README.md"
+  ],
+  "records": [
+    {
+      "source": "README.md",
+      "key": "format",
+      "value": "CSV",
+      "kind": "fact",
+      "share_approved": true
+    },
+    {
+      "source": "README.md",
+      "key": "task",
+      "value": "test",
+      "kind": "open",
+      "share_approved": true
+    }
+  ]
+}

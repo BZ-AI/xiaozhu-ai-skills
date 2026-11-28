@@ -1,0 +1,16 @@
+{
+  "audience": "store owner",
+  "task": "inventory",
+  "deliverable": "one report",
+  "success_rule": "one paid order",
+  "failure_rule": "no purchase",
+  "evidence": [
+    {
+      "id": "1",
+      "kind": "interview",
+      "date": "2026-01-01",
+      "reference": "authorized note",
+      "verified_by_user": true
+    }
+  ]
+}

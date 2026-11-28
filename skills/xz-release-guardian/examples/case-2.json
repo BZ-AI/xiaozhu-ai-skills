@@ -1,0 +1,25 @@
+{
+  "expected": {
+    "domain": "synthetic-domain",
+    "repository": "synthetic-repository",
+    "deployment": "synthetic-deployment",
+    "source_directory": "synthetic-source_directory"
+  },
+  "observed": {
+    "domain": "different",
+    "repository": "synthetic-repository",
+    "deployment": "synthetic-deployment",
+    "source_directory": "synthetic-source_directory"
+  },
+  "tests": [
+    {
+      "command": "synthetic test",
+      "exit_code": 0,
+      "evidence": "synthetic fixture only"
+    }
+  ],
+  "security_review": true,
+  "rollback_verified": true,
+  "approval": true,
+  "rollback_version": "synthetic-v1"
+}

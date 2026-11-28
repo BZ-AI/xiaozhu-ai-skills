@@ -1,0 +1,18 @@
+{
+  "records": [
+    {
+      "id": "A",
+      "authorized": true,
+      "anonymized": true,
+      "stage": "entry",
+      "category": "access",
+      "count": 10
+    }
+  ],
+  "rules": {
+    "access": {
+      "confirmed": true,
+      "text": "Use the marked entrance."
+    }
+  }
+}

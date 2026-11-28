@@ -1,0 +1,11 @@
+{
+  "paths": [
+    "../secret.env"
+  ],
+  "authorized": [
+    "../secret.env"
+  ],
+  "rules": {
+    ".env": "x"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "impressions": 1000,
+  "clicks": 20,
+  "engaged": 120,
+  "nested_comparable": true,
+  "min_denominator": 10,
+  "baseline_ctr": 0.05,
+  "baseline_engagement": 0.2
+}

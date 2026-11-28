@@ -1,0 +1,11 @@
+{
+  "evidence": [
+    {
+      "id": "2",
+      "kind": "counterexample",
+      "date": "2026-01-01",
+      "reference": "authorized note",
+      "verified_by_user": true
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "A",
+    "consented": true,
+    "status": "blocked",
+    "due": "2026-11-26",
+    "updated": "2026-11-27"
+  },
+  {
+    "id": "B",
+    "consented": true,
+    "status": "complete"
+  }
+]

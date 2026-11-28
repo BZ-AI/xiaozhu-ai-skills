@@ -1,0 +1,12 @@
+{
+  "records": [
+    {
+      "id": "A",
+      "authorized": true,
+      "anonymized": true,
+      "stage": "after",
+      "category": "refund",
+      "count": 5
+    }
+  ]
+}

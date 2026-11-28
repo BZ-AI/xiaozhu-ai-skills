@@ -1,0 +1,22 @@
+{
+  "allowed_sources": [
+    ".env",
+    "a.md"
+  ],
+  "records": [
+    {
+      "source": ".env",
+      "key": "secret",
+      "value": "sensitive",
+      "kind": "fact",
+      "share_approved": true
+    },
+    {
+      "source": "a.md",
+      "key": "key",
+      "value": "password=abc",
+      "kind": "fact",
+      "share_approved": true
+    }
+  ]
+}

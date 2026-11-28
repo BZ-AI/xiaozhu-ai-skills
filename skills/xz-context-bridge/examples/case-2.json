@@ -1,0 +1,22 @@
+{
+  "allowed_sources": [
+    "a.md",
+    "b.md"
+  ],
+  "records": [
+    {
+      "source": "a.md",
+      "key": "format",
+      "value": "CSV",
+      "kind": "fact",
+      "share_approved": true
+    },
+    {
+      "source": "b.md",
+      "key": "format",
+      "value": "XLSX",
+      "kind": "fact",
+      "share_approved": true
+    }
+  ]
+}
