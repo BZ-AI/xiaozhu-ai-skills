@@ -1,0 +1,13 @@
+{
+  "schema": "skillpublish.mcp-scaffold.v1",
+  "name": "skillpublish-mcp-xz-strength-to-value",
+  "version": "0.1.1-public-preview",
+  "transport": "stdio",
+  "command": [
+    "python",
+    "-B",
+    "mcp_server.py"
+  ],
+  "primary_script": "scripts/strengths.py",
+  "license_kind": "PROPRIETARY"
+}
